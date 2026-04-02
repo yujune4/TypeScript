@@ -1,0 +1,14 @@
+var myString = "Hello World";
+console.log("String:", myString);
+var myNumber = 123;
+console.log("Number:", myNumber);
+var myBoolean = true;
+console.log("Boolean:", myBoolean);
+var myNull = null;
+console.log("Null:", myNull);
+var myAny = "시작은 문자열";
+console.log("Any:", myAny);
+myAny = 100;
+console.log("changed to number:", myAny);
+myAny = false;
+console.log("changed to boolean:", myAny);
